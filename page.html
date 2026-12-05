@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; font-family: Georgia, 'Times New Roman', serif; background: #f7f3ea; color: #141414; overflow: hidden; }
+  .page { width: 1024px; height: 1024px; padding: 20px 34px 18px; }
+  .topline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 15px; letter-spacing: 2.5px; text-transform: uppercase; color: #7a6a4f; border-bottom: 2px solid #141414; padding-bottom: 8px; }
+  .masthead { text-align: center; padding: 8px 0 7px; border-bottom: 5px double #141414; }
+  .masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 16px; letter-spacing: 6px; text-transform: uppercase; color: #a31621; font-weight: bold; }
+  .masthead h1 { font-size: 54px; line-height: 1.02; letter-spacing: 1px; margin: 2px 0; }
+  .masthead .date { font-family: Arial, Helvetica, sans-serif; font-size: 19px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
+  .lead { display: flex; gap: 22px; margin-top: 12px; }
+  .lead .art { width: 600px; height: 258px; display: block; border: 1px solid #141414; }
+  .lead-text { flex: 1; }
+  .tag { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #fff; background: #a31621; display: inline-block; padding: 4px 8px; margin-bottom: 8px; }
+  .tag.blue { background: #1d4e89; }
+  .lead-text h2 { font-size: 36px; line-height: 1.05; }
+  .lead-text p { font-size: 17px; line-height: 1.32; margin-top: 8px; color: #333; }
+  .rule { border-top: 2px solid #141414; margin: 8px 0 7px; }
+  .row2 { display: flex; gap: 22px; }
+  .story { flex: 1; }
+  .story h3 { font-size: 23px; line-height: 1.12; margin: 6px 0; }
+  .story p { font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.38; color: #333; }
+  .row3 { display: flex; gap: 22px; margin-top: 8px; border-top: 2px solid #141414; padding-top: 8px; }
+  .story3 { flex: 1; }
+  .story3 h4 { font-size: 19px; line-height: 1.15; margin: 5px 0; }
+  .story3 p { font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.38; color: #333; }
+  .footer { margin-top: 8px; border-top: 5px double #141414; padding-top: 8px; font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.42; }
+  .footer b { color: #a31621; }
+  .credit { margin-top: 6px; font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; color: #777; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline"><span>The world in one picture</span><span>4 December 2026</span><span>One day &middot; One page</span></div>
+  <div class="masthead">
+    <div class="kicker">The day&rsquo;s world news</div>
+    <h1>FRIDAY 4 DECEMBER 2026</h1>
+    <div class="date">Blast at Sarov nuclear centre &middot; Papua toll 62 &middot; Gaza force nears</div>
+  </div>
+
+  <div class="lead">
+    <svg class="art" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An explosion bursting over a dark research facility at night">
+      <defs>
+        <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0b0e1a"/><stop offset="1" stop-color="#232a3d"/>
+        </linearGradient>
+        <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#fff3b0"/><stop offset="0.35" stop-color="#ffb020"/><stop offset="0.7" stop-color="#f0551d"/><stop offset="1" stop-color="#f0551d" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="smoke" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#5a5f6e" stop-opacity="0.85"/><stop offset="1" stop-color="#5a5f6e" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="600" height="300" fill="url(#night)"/>
+      <g fill="#c8c4b8">
+        <circle cx="48" cy="52" r="1.6"/><circle cx="120" cy="34" r="1.3"/><circle cx="205" cy="66" r="1.6"/>
+        <circle cx="330" cy="30" r="1.4"/><circle cx="430" cy="58" r="1.6"/><circle cx="512" cy="36" r="1.3"/>
+        <circle cx="566" cy="86" r="1.6"/><circle cx="80" cy="120" r="1.2"/><circle cx="540" cy="130" r="1.2"/>
+      </g>
+      <g fill="#151a26">
+        <rect x="0" y="215" width="600" height="85"/>
+        <rect x="60" y="168" width="90" height="47"/><rect x="170" y="188" width="120" height="27"/>
+        <rect x="310" y="176" width="70" height="39"/><rect x="400" y="158" width="110" height="57"/>
+        <rect x="530" y="190" width="70" height="25"/>
+        <rect x="96" y="138" width="8" height="30"/><rect x="428" y="126" width="8" height="32"/>
+      </g>
+      <g fill="#f7c948">
+        <rect x="76" y="180" width="10" height="12"/><rect x="104" y="180" width="10" height="12"/>
+        <rect x="200" y="198" width="10" height="10"/><rect x="238" y="198" width="10" height="10"/>
+        <rect x="330" y="188" width="10" height="10"/><rect x="418" y="172" width="10" height="12"/>
+        <rect x="452" y="172" width="10" height="12"/><rect x="486" y="172" width="10" height="12"/>
+      </g>
+      <circle cx="300" cy="150" r="150" fill="url(#burst)"/>
+      <g fill="#ff7a1a">
+        <polygon points="300,42 316,110 372,76 336,128 396,128 340,160 388,196 322,178 318,240 300,182 282,240 278,178 212,196 260,160 204,128 264,128 228,76 284,110"/>
+      </g>
+      <circle cx="300" cy="150" r="46" fill="#fff3b0"/>
+      <circle cx="300" cy="150" r="26" fill="#ffe08a"/>
+      <ellipse cx="300" cy="72" rx="120" ry="26" fill="url(#smoke)"/>
+      <ellipse cx="392" cy="98" rx="86" ry="20" fill="url(#smoke)"/>
+      <ellipse cx="212" cy="96" rx="80" ry="18" fill="url(#smoke)"/>
+      <g fill="#ffb020">
+        <circle cx="180" cy="60" r="3"/><circle cx="420" cy="52" r="3"/><circle cx="470" cy="110" r="2.4"/>
+        <circle cx="140" cy="120" r="2.4"/><circle cx="380" cy="30" r="2"/><circle cx="250" cy="36" r="2.4"/>
+      </g>
+    </svg>
+    <div class="lead-text">
+      <span class="tag">Lead &middot; Russia</span>
+      <h2>Blast kills 5 at Russia&rsquo;s nuclear arms centre</h2>
+      <p>Russian officials said on Friday five staff were killed in a fire at the Sarov nuclear research centre, one of the country&rsquo;s most sensitive weapons sites. Radiation levels are normal and there is no threat to the public, they said.</p>
+      <p>The blast came as Europe confronted renewed pressure from Moscow, with London and Paris denouncing as fake a purported transcript of a call between their leaders.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="row2">
+    <div class="story">
+      <span class="tag blue">Asia-Pacific</span>
+      <h3>Papua toll rises to 62</h3>
+      <p>Police said on Friday the death toll from days of unrest across Indonesia&rsquo;s Papua region has risen to 62, with 39 killed in Wamena. About 69 people were injured and more than 11,000 displaced after a dormitory attack and false reports that followed it.</p>
+    </div>
+    <div class="story">
+      <span class="tag blue">Middle East</span>
+      <h3>Gaza force &lsquo;could enter in a month&rsquo;</h3>
+      <p>An international stabilisation force could enter Gaza within 30 to 60 days, the Board of Peace chief told the AP, with the first troops starting in Rafah and Palestinian police training in Egypt soon.</p>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="story3">
+      <span class="tag">Europe</span>
+      <h4>Fake transcript denounced</h4>
+      <p>London and Paris denounced as fake a purported transcript of a call between Britain&rsquo;s prime minister and France&rsquo;s president, circulated by Russian sources; Moscow complained to both capitals.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">Americas</span>
+      <h4>Gonz&aacute;lez returns from exile</h4>
+      <p>Edmundo Gonz&aacute;lez, widely recognised as the winner of Venezuela&rsquo;s 2024 election, landed outside Caracas on Thursday night after more than two years in exile in Spain.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">Weather</span>
+      <h4>Storm kills 3 in California and Mexico</h4>
+      <p>A storm that drenched Southern California and battered Tijuana killed at least three people, leaving mud-covered roads, stranded cars and a closed border crossing.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>Also today:</b> Houthi strike on a Saudi base kills Syria&rsquo;s navy chief and three officers &middot; UN conference: keep humans in control of nuclear weapons as AI spreads &middot; Philippine vice-president testifies in her impeachment trial &middot; Canadian pilot drops leaflets over Havana calling for free elections &middot; Gambia votes on Saturday, Barrow seeking a third term
+  </div>
+  <div class="credit">Events that happened or were first reported on Friday 4 December 2026 &middot; Illustration: a blast over the Sarov centre, drawn for this page</div>
+</div>
+</body>
+</html>
